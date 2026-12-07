@@ -6,7 +6,7 @@ let speeds = [];
 let holdAmounts = [0.08, 0.08, 0.08, 0.08, 0.08];
 
 async function setup() {
-  createCanvas(700, 600);
+  createCanvas(1000, 900);
   textAlign(CENTER, TOP);
   textSize(12);
   table = await loadTable("IN32-4.0-unemployment--by-SEB--table-format.csv", ",", "header");
