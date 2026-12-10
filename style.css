@@ -5,3 +5,13 @@ html, body {
 canvas {
   display: block;
 }
+@media screen and (max-width: 960px){
+.wrapper {
+width:640px;
+}
+}
+@media screen and (max-width: 640px) {
+.wrapper {
+width: 320px;
+}
+}
